@@ -3,9 +3,8 @@
 
 #include <stdbool.h>
 
-//Grillas cuadradas
-int default_side_size = 10;
-int default_gen_limit = 100;
+extern const int default_side_size;
+extern const int default_gen_limit;
 
 struct game_map {
     int side;

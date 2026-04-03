@@ -1,5 +1,10 @@
 #include "utils.h"
 
+//Grillas cuadradas
+const int default_side_size = 10;
+const int default_gen_limit = 100;
+
+
 void generator_1(struct game_map * map){
     int side = map->side;
     int i = side / 2;
