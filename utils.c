@@ -1,9 +1,10 @@
 #include "utils.h"
 
 //Grillas cuadradas
-const int default_side_size = 10;
+const int default_side_size = 1000;
 const int default_gen_limit = 100;
-
+const int paralelizable_threshold = 0;     //TODO: poner numero coherente y revisar logica
+const int number_threads = 10;
 
 void generator_1(struct game_map * map){
     int side = map->side;
@@ -53,5 +54,5 @@ void generator_4(struct game_map * map){
 }
 
 void generator(struct game_map * map){
-    generator_3(map);
+    generator_4(map);
 }

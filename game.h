@@ -1,6 +1,8 @@
 #ifndef GAME_LOGIC_H
 #define GAME_LOGIC_H
 
-void play();
+#include "utils.h"
+
+void play(bool parallel, bool verbose);
 
 #endif
